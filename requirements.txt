@@ -1,0 +1,9 @@
+nlr-pysam==7.1.1.post1
+pvlib==0.15.2
+pandas==3.1.0
+numpy==2.5.4
+altair==6.3.0
+matplotlib==3.11.2
+ipython==9.17.1
+anywidget==0.11.0
+streamlit==1.65.0
