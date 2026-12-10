@@ -58,8 +58,7 @@ PREVIA-FV/
 ├── fvcore/
 │   ├── datos.py            # PVGIS y conversión del TMY para PySAM
 │   └── simulacion.py       # Creación y ejecución de modelos PySAM
-├── data/                   # CSV de demanda y precios del caso de demostración
-├── docs/context/           # Contexto de aplicación, PySAM y pvlib
+├── images		    # Imagen para README.md
 ├── ejemplo_uso.ipynb       # Notebook de exploración
 └── requirements.txt        # Dependencias principales fijadas
 ```
