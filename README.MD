@@ -10,7 +10,7 @@ Streamlit.
 > núcleo disponibles en este repositorio cubren solo una parte del alcance
 > previsto.
 
-![Vista del Dashboard PREVIA-FV](images\dashboard.jpg)
+![Vista del Dashboard PREVIA-FV](images/dashboard.jpg)
 
 ## Objetivo
 
