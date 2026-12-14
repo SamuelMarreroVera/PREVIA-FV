@@ -2,7 +2,7 @@
 
 Piloto para el prediseño y la evaluación técnico-económica de instalaciones
 fotovoltaicas de autoconsumo, con o sin batería. El proyecto combina datos
-meteorológicos de PVGIS, simulaciones de PySAM y una interfaz exploratoria en
+meteorológicos de PVGIS, simulaciones de PySAM y datos de elaboración propia a partir de ESIOS. Además, incluyeuna interfaz exploratoria en
 Streamlit.
 
 > **Estado:** prueba de concepto. Los resultados y supuestos económicos aún
@@ -27,13 +27,13 @@ de diseño o asesoramiento definitivo.
 - Creación y ejecución de modelos de PySAM basados en la configuración
   `PVWattsBatteryResidential`, con planta FV, batería, red, tarifas y
   financiación.
-- Barrido de sensibilidad configurado en `main.py`: cinco capacidades FV,
+- Barrido de sensibilidad configurado en `main.py`: cinco valores de pontecia de la planta FV,
   tres inclinaciones y cuatro capacidades de batería (60 combinaciones).
 - Panel Streamlit para explorar el caso de demostración y seleccionar una
   combinación.
 - Gráficas comparativas de LCOE y NPV, y gráficas horarias de resultados
   eléctricos y de batería.
-- Datos horarios CSV de demanda y precios utilizados por el caso de
+- Datos horarios CSV de demanda y precios utilizados para el caso de
   demostración.
 
 La aplicación presenta resultados exportados por los módulos PySAM. En el
@@ -58,7 +58,7 @@ PREVIA-FV/
 ├── fvcore/
 │   ├── datos.py            # PVGIS y conversión del TMY para PySAM
 │   └── simulacion.py       # Creación y ejecución de modelos PySAM
-├── images		    # Imagen para README.md
+├── images		              # Imagen para README.md
 ├── ejemplo_uso.ipynb       # Notebook de exploración
 └── requirements.txt        # Dependencias principales fijadas
 ```
@@ -112,7 +112,8 @@ se ejecutan correctamente solo con llamar a `ejecutar_modelo`.
 ## Pasos futuros
 
 - Implementar configuracion de modelos desde archivos JSON.
-- 
+- Implementar la gestión de simulaciones
+- Añadir herramientasde visualizacion y análisis
 
 ## Documentación de contexto
 
